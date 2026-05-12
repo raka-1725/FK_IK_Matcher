@@ -57,12 +57,12 @@ class FKIKMatcher(MayaQWidgetDockableMixin, QtWidgets.QDialog):
         main_layout.addWidget(ik_group)
 
         #Buttons
-        self.btn_ik_to_fk = QtWidgets.QPushButton("MATCH IK -> FK (Snap Handle to Wrist)")
+        self.btn_ik_to_fk = QtWidgets.QPushButton("MATCH IK -> FK")
         self.btn_ik_to_fk.setFixedHeight(40)
         self.btn_ik_to_fk.setStyleSheet("background-color: #444; font-weight: bold; color: #fff;")
         self.btn_ik_to_fk.clicked.connect(self.run_ik_to_fk)
 
-        self.btn_fk_to_ik = QtWidgets.QPushButton("MATCH FK -> IK (Snap CTRLs to Joints)")
+        self.btn_fk_to_ik = QtWidgets.QPushButton("MATCH FK -> IK")
         self.btn_fk_to_ik.setFixedHeight(40)
         self.btn_fk_to_ik.setStyleSheet("background-color: #555; font-weight: bold; color: #fff;")
         self.btn_fk_to_ik.clicked.connect(self.run_fk_to_ik)
